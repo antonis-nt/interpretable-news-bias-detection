@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Raw and generated data
+data_preprocess/*.csv
+data/*.csv
+*.csv
+!results/*.csv
+!results/**/*.csv
+
+# Model checkpoints and artifacts
+results/bert/checkpoint-*/
+checkpoints/
+*.safetensors
+pytorch_model.bin
+optimizer.pt
+scheduler.pt
+*.joblib
+
+# Notebook and IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

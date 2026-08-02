@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1,notes
+TF-IDF + Logistic Regression,0.549,0.482,0.556,0.516,"Precision, recall and F1 are for the biased class"
+BERT base uncased,0.535076,0.475480,0.707937,0.568878,"Class-weighted fine-tuning; metrics are for the biased class"
